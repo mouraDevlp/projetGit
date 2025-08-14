@@ -780,9 +780,8 @@ function Footer() {
           
           <div className="footer-section">
             <h4>Services</h4>
-            <p>Coupe Classique</p>
-            <p>Rasage Traditionnel</p>
-            <p>Soins Visage</p>
+            <p>Coupe Adulte</p>
+            <p>Coupe Enfant</p>
           </div>
         </div>
         
