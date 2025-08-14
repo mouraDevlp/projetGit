@@ -551,8 +551,8 @@ function AboutPage() {
               
               <Card>
                 <CardContent className="stat-item">
-                  <div className="stat-number">6</div>
-                  <div className="stat-label">Services premium</div>
+                  <div className="stat-number">2</div>
+                  <div className="stat-label">Services disponibles</div>
                 </CardContent>
               </Card>
             </div>
