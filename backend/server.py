@@ -166,10 +166,23 @@ async def create_booking(booking: BookingCreate):
         # Send confirmation email
         send_confirmation_email(booking_data)
         
+        # Create response data without datetime for JSON serialization
+        response_booking = {
+            "id": booking_id,
+            "name": booking.name,
+            "email": booking.email,
+            "phone": booking.phone,
+            "service": booking.service,
+            "date": booking.date,
+            "time": booking.time,
+            "notes": booking.notes,
+            "status": "confirmed"
+        }
+        
         return {
             "message": "Réservation confirmée avec succès!",
             "booking_id": booking_id,
-            "booking": booking_data
+            "booking": response_booking
         }
         
     except HTTPException:
