@@ -113,31 +113,21 @@ function HomePage() {
           <div className="services-grid">
             <Card className="service-card">
               <CardHeader>
-                <CardTitle>Coupe Classique</CardTitle>
-                <CardDescription>Coupe traditionnelle avec finitions précises</CardDescription>
+                <CardTitle>Coupe Adulte</CardTitle>
+                <CardDescription>Coupe de cheveux pour adulte</CardDescription>
               </CardHeader>
               <CardContent>
-                <div className="service-price">25€</div>
+                <div className="service-price">15€</div>
               </CardContent>
             </Card>
             
             <Card className="service-card">
               <CardHeader>
-                <CardTitle>Rasage Traditionnel</CardTitle>
-                <CardDescription>Rasage à l'ancienne au rasoir droit</CardDescription>
+                <CardTitle>Coupe Enfant</CardTitle>
+                <CardDescription>Coupe de cheveux pour enfant (jusqu'à 12 ans)</CardDescription>
               </CardHeader>
               <CardContent>
-                <div className="service-price">35€</div>
-              </CardContent>
-            </Card>
-            
-            <Card className="service-card">
-              <CardHeader>
-                <CardTitle>Package Complet</CardTitle>
-                <CardDescription>Coupe + Barbe + Soin visage</CardDescription>
-              </CardHeader>
-              <CardContent>
-                <div className="service-price">70€</div>
+                <div className="service-price">10€</div>
               </CardContent>
             </Card>
           </div>
