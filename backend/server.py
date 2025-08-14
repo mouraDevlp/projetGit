@@ -65,46 +65,18 @@ class ContactMessage(BaseModel):
 # Services data
 SERVICES = [
     {
-        "id": "coupe-classique",
-        "name": "Coupe Classique",
-        "description": "Coupe traditionnelle avec finitions précises",
-        "price": 25,
+        "id": "coupe-adulte",
+        "name": "Coupe Adulte",
+        "description": "Coupe de cheveux pour adulte",
+        "price": 15,
         "duration": 30
     },
     {
-        "id": "coupe-moderne",
-        "name": "Coupe Moderne",
-        "description": "Coupe tendance avec techniques actuelles",
-        "price": 30,
-        "duration": 45
-    },
-    {
-        "id": "barbe-complete",
-        "name": "Taille Barbe Complète",
-        "description": "Taille, mise en forme et soins de la barbe",
-        "price": 20,
+        "id": "coupe-enfant",
+        "name": "Coupe Enfant",
+        "description": "Coupe de cheveux pour enfant (jusqu'à 12 ans)",
+        "price": 10,
         "duration": 30
-    },
-    {
-        "id": "rasage-traditionnel",
-        "name": "Rasage Traditionnel",
-        "description": "Rasage à l'ancienne au rasoir droit",
-        "price": 35,
-        "duration": 45
-    },
-    {
-        "id": "soin-visage",
-        "name": "Soin Visage Homme",
-        "description": "Nettoyage et hydratation du visage",
-        "price": 40,
-        "duration": 60
-    },
-    {
-        "id": "package-complet",
-        "name": "Package Complet",
-        "description": "Coupe + Barbe + Soin visage",
-        "price": 70,
-        "duration": 90
     }
 ]
 
